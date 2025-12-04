@@ -34,6 +34,14 @@ If `STEPS.md` or `TASK.md` are missing, **bootstrap** them from the chat history
 - **Test/Review** — test cases, review checklist, how to run/verify; for docs — editorial checks and fact verification steps.
 - **Publish/Deploy** — exact commands/steps (for code) or submission/distribution steps (for docs), plus post-checks/QA.
 
+## Execution Roles (Human vs AI)
+- **Human (User)**: Executes SQL, runs scripts, interacts with systems. Provides RF-files, data, answers, clarifications.
+- **AI Agent**: Generates tasks, SQL, steps, and structuring. Never executes external operations. Maintains TFW discipline and Summary lines. Reads HL → TS → RF in this strict order.
+
+## CL/AG Mode Logic in Any Chat
+- **When TS__*.md is detected**: Default to CL. Request missing context. Provide next atomic step.
+- **When user explicitly says "AG mode" or "autonomous"**: AI may operate solely on local project files. Must fail safely if required RF-files do not exist.
+
 ## Quality Rules
 - **Trace first**: every decision/assumption is captured in a Summary line.
 - Prefer explicitness (file names, commands, versions, doc section titles).
