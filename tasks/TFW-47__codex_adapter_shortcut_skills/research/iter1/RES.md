@@ -57,6 +57,8 @@ Reference: [1_briefing.md](1_briefing.md). User direction: EV abbreviation accep
 | FC1 | process | User's most active projects (case-01, afd, tfw) — user explicitly named these as the empirical base for design decisions. "afd" = `case-05` at `D:\projects\research\case-05` | User, briefing session 2026-07-17 | ★★★ |
 | FC2 | environment | AFD-36/A (Codex executor) is the first and only RF to properly fill §5 Evidence with per-AC table, status vocabulary, and verdict line. All other RFs across all projects (case-01 30+ RFs, tfw 38 tasks) have no §5 Evidence section | Empirical scan, Gather stage | ★★★ |
 
+> fact-candidates: processed 2026-08-05
+
 ## Strategic Insights (Research)
 
 | # | Category | Insight | Source | Confidence |
