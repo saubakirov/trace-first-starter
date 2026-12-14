@@ -1,7 +1,7 @@
 # TFW Adapters
 
 `.tfw/adapters/manifest.yaml` is the single tooling-only copy/check map. It declares the
-four vendor roots, the exact standard public commands, their canonical workflows and roles, and
+supported adapters, the exact standard public commands, their canonical workflows and roles, and
 the source/target strategy. Runtime roles never read the manifest; installed vendor files
 route to canonical workflows, which remain authoritative.
 
@@ -11,9 +11,8 @@ persistent adapter names its one exact path. New Plan reads this profile after t
 and shared-rule reads. Answer the substantive request first. At Step 5 or an earlier
 route decision, apply the common startup card once. Re-read the profile only on
 material change. Phase holders receive bounded dispatch and current status. Other
-role commands do not preload it. Cursor keeps common-only compatibility without a fourth product
-profile. Profiles own
-mechanics and dated limitations, never authorization, Role Locks or a copied workflow algorithm.
+role commands do not preload it. Cursor and OpenCode use the common rules without a provider
+profile. Profiles own mechanics and dated limitations, never authorization, Role Locks or a copied workflow algorithm.
 They are `.tfw/` payload files, so init/update distribute them with the framework; no runtime
 manifest lookup, registry or generated loader is added.
 
@@ -23,6 +22,10 @@ manifest lookup, registry or generated loader is added.
 | Claude Code | `CLAUDE.md` | `.claude/commands/tfw-*.md` |
 | Cursor | `.cursor/rules/tfw.mdc` | `.cursor/commands/tfw-*.md` |
 | Antigravity | `.agents/rules/tfw.md` | `.agents/skills/tfw-*/SKILL.md` |
+| OpenCode | `AGENTS.md` | `.opencode/commands/tfw-*.md` |
+
+Codex and [OpenCode](opencode/README.md) can share `AGENTS.md`. Select each independently.
+Verify the `TFW:CODEX` and `TFW:OPENCODE` blocks separately and preserve project text.
 
 `init.md` installs the manifest's exact target set, `update.md` repairs those same copies,
 and `config.md` verifies affected generated copies. Missing sources, targets, roles, extra or
@@ -35,7 +38,7 @@ review and accounting capabilities must be verified separately on the selected s
 All adapters retain the `manual`, `visible-agents`, `subagents` semantics for one or
 multiple phases. One owner-facing Coordinator can govern phase-local cycles through native roles;
 distinct phase holders remain available under authority. Selected profiles map actual surface
-mechanics, not provider-wide permissions. Cursor is common-only and makes no tailored native offer.
+mechanics, not provider-wide permissions. Cursor and OpenCode are common-only and make no tailored native offer.
 Distinguish P0 documentation, P1 operation, P2 source reconstruction, P3 checkpoint series and P4
 complete native trial. Installation/parity and Codex observations cannot establish another surface.
 Unavailable provision/address/fresh-review controls retain their exact pending act. Adopt via the
@@ -67,7 +70,7 @@ package ownership or opt-in. Source, installed, reproduced and live-observed rem
 
 ## Command-entry contract
 
-All four adapters preserve the same boundary from `conventions.md` `Tool Adapter Pattern`:
+All adapters preserve the same boundary from `conventions.md` `Tool Adapter Pattern`:
 discover the receiver, reach one canonical workflow, bind its Role Lock before task action,
 execute its Read Contract in order, obey its gates/stops, and name the canonical next
 `/tfw-*` route. Full-copy command receivers begin with byte-identical canonical workflow

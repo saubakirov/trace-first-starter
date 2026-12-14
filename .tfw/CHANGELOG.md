@@ -5,6 +5,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [Semantic V
 
 ## [Unreleased]
 
+### Added
+
+- OpenCode can load the same workflows and continue existing tasks from project files
+  (PR #9, issue #8, NeoN1X337). Select `opencode` explicitly. Codex and OpenCode can
+  share `AGENTS.md` while keeping separate routing and preserving project rules.
+
 ### Documentation
 
 - FLC (`TFW_20261011-192605_FLC`): independently reviewed, bounded diagnosis of

@@ -54,12 +54,29 @@ fictional economics task; the optional helper never gates setup.
   Preserve all state; skip discovery, research,
   config creation, and init-task creation. Select the adapter explicitly when it cannot be inferred,
   read `Workflow activation and routing` only when repairing its persistent coordination block,
-  run the Core Economics, Daily and Feedback prewrite gates below before any repair write. Apply its persistent row and all manifest command rows, then apply/check
+  apply Shared project instructions and the Core Economics, Daily and Feedback prewrite gates
+  below before any repair write. Apply its persistent row and all manifest command rows, then apply/check
   the accepted skill groups. Verify bytes/blocks, roles, paths, idempotence, foreign neighbors and unchanged
   configured state; report applied/preserved/refused paths, then stop. Never jump to discovery or research.
 
 Never reset an existing project or guess its adapter. Contradictory source/receiver ownership stops
 before config/state writes. An existing root or `.tfw/README.md` is not a blank starter surface.
+
+### Shared project instructions
+
+For Full init and Adapter Attach/Repair, check selected persistent targets before writes.
+Do not infer adapter selection from a shared file or skill path.
+For OpenCode read `.tfw/adapters/opencode/README.md` and check command expansion
+and discovery before installing copies. Check whether shared project rules
+in `CLAUDE.md` will still load when `AGENTS.md` takes precedence. Report any loss and
+resolve it with the owner before changing discovery. Preserve project configuration
+unless explicitly authorized. Check the same risk when adding Codex to an OpenCode project.
+
+For a new `AGENTS.md` compose the selected blocks once. In an existing file, treat each
+marker name separately. Preserve unmarked content and other adapters. If a required pair
+is absent, report the missing block for operator insertion and leave the file untouched.
+Reject duplicate, incomplete, nested or overlapping pairs. Verify each selected range
+and repeat without a diff before reporting success.
 
 ### Feedback prewrite and installation
 
@@ -70,7 +87,7 @@ and retirement. The group contains the canonical source and only the entries for
 | Receiver path | When to include |
 |---|---|
 | `.tfw/extensions/feedback/SKILL.md` | All receivers, including direct-file use in Cursor |
-| `.agents/skills/tfw-feedback/SKILL.md` | Codex or Antigravity, once even when both are selected |
+| `.agents/skills/tfw-feedback/SKILL.md` | Codex, Antigravity or OpenCode, once even when several are selected |
 | `.claude/skills/tfw-feedback/SKILL.md` | Claude Code |
 
 1. Use the canonical file's bytes from the verified target revision. A target without the skill
@@ -225,7 +242,7 @@ verification. Check actual producing-role handovers and completed dispositions t
 for task-bound work also validate this Coordinator's own bounded economics
 JSONL or typed failure receipt and return its resolvable file/revision/hash.
 no unrelated history/count gate applies. Include the three selected `coordinator.md` payload paths
-and exact Plan-time discovery; Cursor remains common compatibility without a fourth profile. A
+and exact Plan-time discovery; Cursor and OpenCode remain common compatibility without a profile. A
 repeated install must produce no new diff and preserve unrelated marker-bounded root content.
 After independent review and applicable knowledge effects, close with `DONE` and a filled outcome;
 stop with `/tfw-plan`.

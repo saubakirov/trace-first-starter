@@ -127,6 +127,12 @@ groups may proceed. Absent/verified dormant source rows may update after classif
 discovery entry. Preview accepted/preserved/refused rows and hashes; only the separately accepted Daily
 group may write its mapped rows in Step 3. Never remove these exclusions during generic copying.
 
+### Shared adapter targets
+
+For a shared `AGENTS.md`, apply “Shared project instructions” from the same pinned
+`workflows/init.md` before adapter writes. A shared file or skill path alone never
+selects an adapter. Preserve unselected blocks and project-owned configuration.
+
 ### Feedback prewrite gate
 
 Before Step 3, read “Feedback prewrite and installation” in the same pinned target's
@@ -187,9 +193,9 @@ Verify Feedback source and selected entries against the pin and check repeat/no-
 paths, digests, conflicts and evidence level in that receipt; leave unselected entries untouched.
 
 At adapter sync, if a persistent coordination block changes, read `Workflow activation and routing`;
-otherwise it is uncharged. Validate four adapters and all exact manifest commands plus the three selected
+otherwise it is uncharged. Validate every manifest adapter and exact command plus the three provider
 `coordinator.md` payload paths and persistent exact profile pointers. Apply exact copies or
-one marker-bounded block; preserve unmarked/foreign neighbors. Antigravity installs to plural
+one marker-bounded block per selected adapter. Preserve unmarked and foreign neighbors. Antigravity installs to plural
 `.agents`; singular `.agent/rules` remains compatible rule location, never inferred workflow support
 or deletion authority. Reject missing/extra commands, wrong roles/paths, duplicate blocks or drift;
 allow retired terms only where intervening history names them.
