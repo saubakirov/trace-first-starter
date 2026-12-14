@@ -1,12 +1,12 @@
 # Claude Code Coordinator profile
 
-Selected by `CLAUDE.md` at new-task entry and Plan Step 5 or a material capability change.
+Selected by `CLAUDE.md` at new-task entry. Re-read only for material capability changes.
 Canonical workflow, current task state, frozen HL and actual owner choice govern authority.
 Read this selected profile only at its checkpoint, without other profiles/tooling manifest.
 
 ## Startup card values
 
-Offer GOAL as the fourth explicit choice (see the common GOAL workflow); verify continuation, independent review and own usage on this exact surface. The three other modes for one or multiple phases are: manual owner-started roles, visible-agent
+If the mode is open, include GOAL. Respect a settled choice. For GOAL verify continuation, independent review and own usage on this exact surface. The three other modes for one or multiple phases are: manual owner-started roles, visible-agent
 role chats, or one owner-facing Coordinator operating distinct native subagents. Explain launcher,
 role location, actual owner actions and reservations. No small-task or one-phase admission limit.
 The selected native surface must actually support command-only role activation, independent context,

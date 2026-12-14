@@ -36,7 +36,7 @@ beside the Contract line, show them to the owner and freeze the chosen task valu
 
 **Impact:** {What changes when this is done — for users, team, product}
 
-> Explicitly imagined stakeholder quote — what they might say when this ships, never passed off as testimony.
+> Use a sourced stakeholder quote only if it illuminates a decision.
 
 ## 2. Current State (As-Is) 🟢 FREE
 Material findings from inspecting the actual project and its context: beneficiaries, use,
@@ -70,7 +70,7 @@ Render As-Is → To-Be; preserve the alternatives and choice rationale in §10 `
 >    phase one line saying what it is for. A partial picture of five phases is not a preview.
 >
 > Before HL approval, show the concrete before/after outcome, §3.2 value flow and §10 alternatives
-> comparison in chat and preserve them here, with the benefit and imagined quote. These views may
+> comparison in chat and preserve them here, with the benefit. These views may
 > be combined, but none may be omitted. Mark illustrative data; do not make the owner open a file
 > or mentally construct the result, value or choice.
 >
@@ -80,7 +80,7 @@ Render As-Is → To-Be; preserve the alternatives and choice rationale in §10 `
 ### 3.2 Value Flow
 
 > Visualize HOW value gets created: user need → causal stages and links → value delivered.
-> Render an ASCII or Mermaid flow with value labels. Show the solution's significant steps,
+> Choose a compact flow with value labels. Show the solution's significant steps,
 > not just the TFW role sequence and not an implementation recipe.
 > This is NOT the outcome preview (§3.1); both views are required and may share one rendering.
 
@@ -241,8 +241,8 @@ Only needed for tasks where consistency across phases matters.
 
 ### Why Not Just...?
 
-> Preserve the comparison shown to the owner: at least two materially different approaches,
-> including the recommendation. State why constraints eliminate an option; do not invent weak
+> Preserve the recommendation and strongest real alternative shown to the owner.
+> If only one route is viable, show the binding constraint in place of the second row. State why constraints eliminate an option; do not invent weak
 > alternatives. Include the consequence of leaving things unchanged.
 
 | Approach | Value | Adoption / operating burden | Risks / tradeoffs | Decision and reason |

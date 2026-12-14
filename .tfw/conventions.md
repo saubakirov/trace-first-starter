@@ -1169,46 +1169,29 @@ role's artifact and return it through that unit's own Coordinator without peer d
 
 ### New-task startup card
 
-On a new Plan request, after identifying the request and active platform, show the owner **one
-startup card** before substantive framing, planning questions or the future-state preview. Use the
-one exact Coordinator profile selected by the active persistent adapter; a common-only adapter says
-so explicitly and makes no tailored provider offer. The card is a display contract, not a file,
-registry, authority, launch receipt or role's first message. Use the owner's language and concrete
-actions, not protocol terms as unexplained choices. Lead with the value: less launch/copying work,
-a useful owner conversation protected from operating noise, independent role judgment and retained
-control over decisions. Do not promise unattended completion while owner actions remain. The same
-TFW cycle and strategic discussion apply in every mode. Its fields must together state:
+**Start with the work.** Give the owner the first useful answer, a concrete objection,
+a preview or a question that changes the outcome. If the request ends at discussion,
+stop there. Do not require a launch decision to discuss a proposal. State any limit that
+affects the answer immediately. Discuss coordination first if that is the request.
 
-1. **Available here:** active platform/surface and what it can do itself, needs the owner to click/do,
-   or cannot do. Ground this in current `provision / addressed send / wait/readback / title/readback`
-   classification (`native`, `owner-assisted`, `unavailable`); name unknowns, not a capability promise.
-2. **Who you talk to:** identify the actual task Coordinator and any proposed phase Coordinator
-   separately. The task Coordinator carries purpose, owner decisions and cross-phase strategy. It receives local role returns in a one-phase or selected same-holder multi-phase arrangement.
-   A distinct phase Coordinator, when selected, absorbs operating detail and returns a bounded
-   phase result; name context cost and actual limits for the chosen topology.
-3. **Mode:** explain all four `Coordination modes` and the owner's actual work. GOAL uses one outcome,
-   bounded steps, periodic/final independent review and the frozen HL; historical attempt contracts keep their limits. The other three admit one/several phases. Map the actual selection.
-   Outside GOAL the role sequence and return route: Coordinator plans; distinct Researcher, Executor and
-   independent Reviewer work only after their gates; roles return vertically to their own
-   Coordinator, which presents only bounded owner gates/results upward.
-   **Who starts agents** is a separate choice: owner, system, or system with an owner click, only
-   where supported and authorized. Default to owner-started work until selected otherwise. Say what
-   can advance automatically and what still waits for the owner. **Communication is on by default:**
-   required reference-only signals on the catalogue edges; substantive questions/results stay in
-   files. Research keeps its stage checkpoints in files and reference returns; owner discussion remains substantive. Only explicit owner-transfer makes the owner carry returns;
-   manual creation alone does not. Explain any separately granted dialogue and its exact boundary.
-4. Visible task titles and task-only grouping: use it when supported; name unavailable mechanics
-   and remaining owner actions. Distinguish known titles from names to set later.
-5. Workspace or checkout arrangement, mutation isolation and how an independent Reviewer receives
-   a fixed reachable Candidate; identify any owner action or unresolved provider limit.
-6. Who chooses model and reasoning effort at each launch, where the rationale is recorded, and
-   whether effective settings are observable. Do not invent a future setting.
-7. Exact `/tfw-* <task[/phase]>` command-only activation for each new role; no briefing or card in
-   that first message. Mark a task ID or phase not yet assigned as unknown, without inventing it.
-8. Remaining owner actions and reservations, followed by safe close: durable returns, independent
-   verdict, required owner acceptance, applicable docs/knowledge effects and the mandatory truthful
-   task changelog; include release effects only when separately authorized. Then archive and dispose
-   only of task-owned resources when safe.
+For new Full work, inspect the selected surface at entry. Show **one short card** in the
+owner's language at Plan Step 5 or earlier if the route affects the next decision.
+Resolve it before the first task record, launch or other dependent act. Use the selected
+profile only. A common-only surface discloses its limits without a tailored offer.
+
+- If no mode was chosen, offer manual (owner starts roles), visible agents (separate
+  chats), subagents (one conversation with separate roles) and GOAL (one outcome,
+  main agent implements under the approved HL with bounded steps and fresh reviews).
+  Explain who starts work, what can continue, who returns decisions and what the owner
+  still does. Mark unsupported choices. If already chosen, read back only that arrangement.
+- State the actual Coordinator and any separate phase holder, autonomy, context cost,
+  workspace isolation, fixed review handoff and remaining reservations through acceptance
+  and cleanup. Report provision, addressed send, wait/readback and title/readback as
+  native, owner-assisted or unavailable. Include material title/grouping, model selection
+  and observability limits. Leave future addresses and settings unknown until observed.
+- Keep launch details at launch. Apply Launch selection, command-only activation and
+  the closed message catalogue. Keep role returns in files and vertical signals by
+  reference. Manual creation alone never makes the owner carry returns.
 
 **Version line.** The card's first row compares the installed `.tfw/VERSION` with the newest exact
 `vX.Y.Z` tag at `tfw.upstream`; pre-release and other suffixed tags never count. It comes from one
@@ -1219,17 +1202,10 @@ it never starts an update. A skipped or failed call, or the limit, shows the new
 the reason and blocks nothing. The upstream itself (`tfw.installed_from: "self"`) makes no call and
 no offer.
 
-The selected profile supplies platform-specific mechanics and current limitations for these fields.
-Unknown future addresses, paths, phase count, title values and settings stay explicitly unknown;
-required mechanics are not optional conveniences. Ask for the initial operating mode with the card,
-then briefly restate the selected arrangement and remaining owner actions in that same display.
-Do not turn this readback into another approval, file or registry. Map the understandable answer to
-the technical selection fields; an unclear answer requires clarification, not an inferred grant.
-The answer is an intended arrangement only. It cannot activate a role, approve HL/TS, satisfy a
-reserved owner gate or grant dialogue/delegation. At Plan Step 5 validate and record this choice
-against current capability and immutable authority; reopen it only for a material boundary change
-or an unresolved choice. Existing-task continuation retains its settled selection unless the owner
-requests a change or a relevant capability actually changes.
+Map the answer to Coordination Selection. Clarify only missing decisions. A mode answer
+resumes the first unfinished step and grants no delegation, dialogue, activation or approval.
+Retain a settled choice on continuation unless the owner requests a change or a material
+capability change requires a decision. No extra card file, approval or launch receipt.
 
 ### Launch selection
 
