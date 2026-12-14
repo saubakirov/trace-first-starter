@@ -111,3 +111,9 @@ provider/month observations live at `~/.tfw/rates`, fresh for the exact model/pr
 existing authority/acceptance/source routes remain. Old optional/custom installations follow the
 core migration guide before connected writes. Neither API equivalents nor cache freshness prove
 subscription charges, historical unchanged prices, ROI or native cross-host behavior.
+
+## Optional project duty
+
+For recurring project questions, bounded events or a weekly retrospective, see
+[MAIN AGENT](extensions/main-agent/README.md) only on request. It starts off.
+Activation requires an explicit project assignment. Scheduling is separate.
