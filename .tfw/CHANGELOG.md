@@ -5,6 +5,17 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [Semantic V
 
 ## [Unreleased]
 
+### 3.12.0 candidate
+
+- Answer the planning question before discussing who runs the work. Keep an explicit
+  choice before the first dependent action, retain settled choices and preserve the
+  owner's controls. Show the outcome, value and strongest real alternative in a form
+  the owner can judge. No invented stakeholder quote is required.
+- Add [optional project duty](extensions/main-agent/README.md) for evidence-based
+  replies, bounded events, transfer and weekly review. Installation starts nothing.
+- Align Plan and selected adapter copies, including the Antigravity four-mode entry.
+  See [migration and rollback](migrations/3.12.0.md).
+
 ### Documentation
 
 - FLC (`TFW_20261011-192605_FLC`): independently reviewed, bounded diagnosis of
@@ -1416,7 +1427,18 @@ deletions.
 
 ### Also in 2.1.0 — `/tfw-task` is retired
 
-> **Folded in at the tag, 2026-09-02, unedited.** This work sat under `## [Unreleased]` while 2.1.0 itself was
+> **Folded in at the tag, 2026-09-02, unedited.** This work sat under `## [Unreleased]
+
+### 3.12.0 candidate
+
+- Answer the planning question before discussing who runs the work. Keep an explicit
+  choice before the first dependent action, retain settled choices and preserve the
+  owner's controls. Show the outcome, value and strongest real alternative in a form
+  the owner can judge. No invented stakeholder quote is required.
+- Add [optional project duty](extensions/main-agent/README.md) for evidence-based
+  replies, bounded events, transfer and weekly review. Installation starts nothing.
+- Align Plan and selected adapter copies, including the Antigravity four-mode entry.
+  See [migration and rollback](migrations/3.12.0.md).` while 2.1.0 itself was
 > untagged — two unreleased sections stacked, the upper one reading as if the lower had shipped. It is the same
 > release: `TFW_20260902-153617_RTMW` closed `DONE` before the tag was cut. The text below is moved verbatim,
 > its headings demoted one level and **one heading renamed** — its `Updating from 2.1.0` said *from* the
