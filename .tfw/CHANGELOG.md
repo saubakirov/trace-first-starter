@@ -5,18 +5,27 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [Semantic V
 
 ## [Unreleased]
 
-### Added
-
-- OpenCode can load the same workflows and continue existing tasks from project files
-  (PR #9, issue #8, NeoN1X337). Select `opencode` explicitly. Codex and OpenCode can
-  share `AGENTS.md` while keeping separate routing and preserving project rules.
-
 ### Documentation
 
 - FLC (`TFW_20261011-192605_FLC`): independently reviewed, bounded diagnosis of
   workflow completion, coordination and knowledge continuity. Preserves observed
   violations, contract ambiguities and evidence limits; changes no framework code,
   role rule or official operating mode. Owner accepted the diagnostic result for closure.
+
+## [3.12.1] — 2026-12-14
+
+### Added
+
+- OpenCode can load the same workflows and continue existing tasks from project files
+  (PR #9, issue #8, NeoN1X337). Select `opencode` explicitly. Codex and OpenCode can
+  share `AGENTS.md` while keeping separate routing and preserving project rules.
+
+Existing projects keep their selected tools. After updating, use `/tfw-init` in Adapter
+Attach/Repair mode to add [OpenCode](adapters/opencode/README.md). Check shared rules
+in `CLAUDE.md` before creating `AGENTS.md`. This adapter adds no native Coordinator
+profile or usage collector.
+
+Update from 3.12.0 or any earlier supported version using the [3.12.1 migration and rollback guide](migrations/3.12.1.md).
 
 ## [3.12.0] — 2026-12-14
 
