@@ -26,6 +26,7 @@ STATIC_SOURCES = [
     (".tfw/migrations/economics-core.md", "reference/migrations/economics-core.md", True),
     (".tfw/migrations/coordination-modes.md", "reference/migrations/coordination-modes.md", True),
     (".tfw/adapters/opencode/README.md", "reference/adapters/opencode.md", True),
+    (".tfw/migrations/3.12.1.md", "reference/migrations/3.12.1.md", True),
     (".tfw/migrations/3.12.0.md", "reference/migrations/3.12.0.md", True),
     (".tfw/extensions/main-agent/README.md", "reference/extensions/main-agent.md", True),
     (".tfw/extensions/economics/SKILL.md", "reference/extensions/economics/skill.md", True),
@@ -174,6 +175,7 @@ def _generate_nav(root: Path) -> None:
     nav["Reference", "Changelog"] = "reference/changelog.md"
     nav["Reference", "Project duty"] = "reference/extensions/main-agent.md"
     nav["Reference", "OpenCode"] = "reference/adapters/opencode.md"
+    nav["Reference", "Updating to 3.12.1"] = "reference/migrations/3.12.1.md"
     nav["Reference", "Updating to 3.12.0"] = "reference/migrations/3.12.0.md"
     nav["Reference", "Compilable Contract"] = "reference/compilable-contract.md"
 
