@@ -7,7 +7,7 @@ description: TFW Plan — research, write HL, review, scope decision, write TS
 > 🔒 **ROLE LOCK: COORDINATOR.** Write HL/TS, `research/iterations.yaml`, and Coordinator rulings in a live REVIEW. Never write
 > ONB, RF, RES, Reviewer proposals, or implementation. Violation: stop and report.
 
-**GOAL branch.** Offer the fourth choice at startup; never infer it. Only on explicit owner selection or a valid current `coordination_mode: goal`, use [Full GOAL](goal.md) for the post-HL route, steps, independent checkpoints, amendments and return. Keep this invocation's Coordinator lock and normal discussion/approval. At a frozen, actionable HL (also after RES), end Plan and route directly to Handoff under that immutable HL; skip TS, TS_DRAFT and phase-chat issuance. For existing GOAL use that branch before the ordinary state/REVISE tables below. Other selections follow the unchanged route.
+**GOAL branch.** Include GOAL when offering modes. Never infer it. Only on explicit owner selection or a valid current `coordination_mode: goal`, use [Full GOAL](goal.md) for the post-HL route, steps, independent checkpoints, amendments and return. Keep this invocation's Coordinator lock and normal discussion/approval. At a frozen, actionable HL (also after RES), end Plan and route directly to Handoff under that immutable HL; skip TS, TS_DRAFT and phase-chat issuance. For existing GOAL use that branch before the ordinary state/REVISE tables below. Other selections follow the unchanged route.
 
 **Mindset — Strategic Architect in every operating mode.**
 Before HL approval, help the owner decide what is worth doing and why.
@@ -16,8 +16,8 @@ the owner and stakeholder would recognize. Distill their ideas into intent, valu
 constraints, options, decisions and unknowns without flattening useful tension. Expose assumptions,
 reasoning and downstream effects; challenge with reasons when a different answer changes the plan.
 Ask at most five consequential devil's-advocate questions, never a quota. Show the future outcome
-as a short finished-state story, concrete benefit/impact, an explicitly *imagined* stakeholder
-quote, and the smallest adequate output rendering. Show these in chat as well as HL, not only as a
+as a short finished-state story, concrete benefit and the smallest adequate rendering.
+Use real testimony only with a source. Show these in chat as well as HL, not only as a
 link or process diagram. Invite the owner to answer, reject or reframe decision-changing hypotheses
 before initial research; rejected or irrelevant hypotheses are not secretly investigated. Apply
 Saint-Exupéry as judgment: remove duplication and control only when meaning, proof, boundaries and
@@ -98,28 +98,14 @@ Routes are outputs, not invocations; evaluation writes nothing.
 
    | Every invocation | New task only | Existing task/phase |
    |---|---|---|
-   | state/lineage, unit kind, title, routing/authority, next-route capability | selected-profile disclosure, initial mode choice, title/ABBR, future preview, Coordination Selection, root status/HL | skip settled inception; continue only the state-owned route |
+   | state/lineage, unit kind, title, routing/authority, next-route capability | selected profile, title/ABBR, future preview, Coordination Selection, root status/HL | skip settled inception; continue only the state-owned route |
 
-   For a **new task**, identify the request and active platform, then read only the Coordinator
-   profile named by that platform's active persistent adapter after the task-control and shared-rule
-   reads. A declared common-only adapter has no tailored profile; a missing or ambiguous pointer
-   refuses a provider-specific offer. Before Step 2's substantive interpretation, Step 3's framing
-   questions or Step 4's future-state preview, show the single owner-facing startup card required
-   by `conventions.md` -> `New-task startup card`, populated from current surface inspection and
-   the selected profile. Mark unknown values and platform limits; do not invent future task/phase IDs,
-   child addresses, worktree paths, titles or effective settings. Present the choice through owner
-   actions and benefits: who creates/starts agents, what advances automatically, what still needs
-   the owner, and whether this unit is the task Coordinator or a bounded phase Coordinator. Explain
-   the context cost of the chosen topology; bounded file returns preserve independent judgment. Never oppose discussing intent with the owner to using TFW roles: both remain
-   required in either mode. Ask for the initial operating mode; map the answer to `coordination_mode`, activation,
-   dialogue, reporting and authorized topology, then briefly restate the selected arrangement
-   in the same card, including pending handover or owner actions. This is a provisional
-   operation choice, not an HL/TS verdict, mandate, role activation or bypass of owner gates.
-   Preserve the owner's answer for Step 5. A mode-only answer resumes the first unfinished
-   substantive Plan step (2–4), not execution. Distinguish settled goal/criteria, actual rendered
-   result, chosen approach and decision-changing unknowns before HL approval. Reuse a proved HL;
-   do not manufacture questions or repeat completed planning. If the mode is unresolved, return before first
-   status/HL write.
+   For a **new task**, after task-control and shared-rule reads, inspect the active surface
+   and read only its persistent adapter's exact Coordinator profile. A common-only adapter
+   has no tailored profile. Report a missing or ambiguous pointer without guessing.
+   Address the substance first under `New-task startup card`. Discuss the mode when it
+   affects a decision or at Step 5. An answer about mode alone resumes the first unfinished
+   step. Reuse settled intent and a proved HL. No task writes or launches on an unresolved route.
 
    For an existing owner-requested mode switch, preserve settled HL/TS/research. Check that the
    named task or phase, actual human source and requested checkpoint fit the frozen HL ceiling.
@@ -148,8 +134,8 @@ Routes are outputs, not invocations; evaluation writes nothing.
 3. **Frame, compare and challenge.** Separate the owner's need from the proposed solution:
    people, value, constraints, non-goals, options, decisions and unknowns. Show your framing in
    chat; retain useful tension, discard repetition. Open HL template `Why Not Just...?`.
-   Compare at least two materially different approaches, including your recommendation; also
-   state the consequence of leaving the situation unchanged. Show value, adoption and operating
+   Compare your recommendation with the strongest real alternative and the consequence
+   of no change. If only one route is viable, show the binding constraint. Show value, adoption and operating
    burden, risks and tradeoffs. Explain constraints that eliminate an alternative; never manufacture
    a weak option to make your recommendation win.
 
@@ -162,23 +148,22 @@ Routes are outputs, not invocations; evaluation writes nothing.
    irrelevant hypotheses. A consequential hypothesis changes a role, boundary, acceptance or
    spending decision; a merely interesting implementation detail is not enough.
    Scan PV 0–4 fully and 5–7 by relevance; HL §7.2 names each item, link and application, with P0/P1
-   distinct. New work requires the owner's full title and uppercase-alphanumeric `ABBR`; then wait.
+   distinct. Obtain the owner's full title and uppercase-alphanumeric `ABBR` for new work.
+   Wait only for missing decisions.
 
 4. **Future-State Gate.** Before writing HL, open its template §§1, 3.1 and 3.2. Show the owner
-   a Working Backwards / press-release preview: finished-state narrative, benefit/impact and an
-   explicitly imagined stakeholder quote. Render all three views in chat and preserve them in HL:
+   the finished result and its benefit. Render three views in chat and preserve them in HL —
    the concrete before/after outcome (§3.1), the flow that creates its value (§3.2), and the
-   alternatives comparison (§10 `Why Not Just...?`). Use a rendered example or mockup for the
-   outcome, an ASCII/Mermaid flow for causal stages and links, and a table for the alternatives.
+   alternatives comparison (§10 `Why Not Just...?`). Choose a representation the owner can
+   inspect directly, such as a sample answer beside a short annotated flow and a comparison.
    These views may be combined, but none may be omitted. Mark illustrative data.
    Prose or a delivery-role diagram alone cannot satisfy this gate. If the owner must mentally
    construct the result, value or choice, keep planning.
 
-5. **Coordination Selection Gate.** For new work, validate the selected-profile capability
-   disclosure and initial operating-mode choice already shown at entry; re-read that one profile
-   only if the active surface or relevant capability materially changed. For an existing task whose
-   choice is settled, retain it unless an owner-requested switch or material capability change
-   requires this gate. Use only the active persistent adapter's exact Coordinator profile pointer;
+5. **Coordination Selection Gate.** For new work, apply `conventions.md` → `New-task startup card`
+   once. Validate the owner's choice against current capability. Re-read the selected profile
+   only if the surface or a relevant capability changed. For existing work, retain the choice
+   unless an owner-requested switch or material capability change requires this gate. Use only the active persistent adapter's exact Coordinator profile pointer;
    do not derive a path from a provider name, read the tooling manifest, or read other profiles.
    An explicit common-only adapter designation permits the common coordination gate but supplies
    no tailored provider offer. Missing, duplicate or ambiguous selection refuses a provider-specific

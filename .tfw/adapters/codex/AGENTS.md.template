@@ -23,13 +23,11 @@ reader or a program reads it, never as a note to agents, deferred work, history 
 | `/tfw-init` | `.tfw/workflows/init.md` |
 | `/tfw-economics` | `.tfw/workflows/economics.md` |
 
-At new-task Plan entry, after identifying the request and active platform and completing the
-workflow's task-control and shared-rule reads, read exactly
-`.tfw/adapters/codex/coordinator.md` for the owner-facing startup card and initial mode choice.
-At Plan Step 5 validate that choice and current capability; re-read this selected profile only
-when the active surface or relevant capability materially changes. The task Coordinator uses the selected profile for new work. Do not preload other profiles or the tooling
-manifest, and do not load this profile for every role command. A missing or ambiguous selected
-pointer refuses a provider-specific offer and is reported without guessing.
+At new Plan entry, after task-control and shared-rule reads, inspect the active surface
+and read only `.tfw/adapters/codex/coordinator.md`. Address the substance first.
+Use the shared startup card at Step 5 or when a route decision matters sooner. Keep settled
+choices. Re-read only for material changes. A missing or ambiguous pointer prevents a
+tailored offer. Never preload other profiles or the tooling manifest for runtime roles.
 For new Full work select `manual`, `visible-agents`, `subagents`, or `goal` explicitly. Only GOAL uses
 `.tfw/workflows/goal.md`: one task, approved HL instead of TS, main-agent execution/fixes, bounded steps and fresh interim/final review. Only research/review use subagents; frozen historical attempt contracts keep their route.
 The other three modes admit one or several phases. One Coordinator may own phase-local cycles under authority;
@@ -39,7 +37,7 @@ but a principal, title or host never supplies a route or mandate.
 
 ### Codex native coordination
 
-At new-task entry, inspect the task tools exposed in the current Codex task and report
+For the Plan card, inspect the task tools exposed in the current Codex task and report
 `provision · addressed send · wait/readback · title/readback`, classifying each as `native`,
 `owner-assisted`, or `unavailable`. `native` requires the corresponding mechanism for the selected mode: task creation or native
 subagent spawn, exact addressed send, event-driven wait/status readback, and both title write plus

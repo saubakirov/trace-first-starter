@@ -1,12 +1,12 @@
 # Codex Coordinator profile
 
-Selected by `AGENTS.md` at new-task entry and Plan Step 5 or a material capability change.
+Selected by `AGENTS.md` at new-task entry. Re-read only for material capability changes.
 Current task status, frozen HL, canonical workflow and actual human choice govern authority.
 Read this selected profile only at its checkpoint; runtime does not load the tooling manifest.
 
 ## Startup card values on Codex
 
-Render the shared startup card from currently exposed mechanisms. Offer GOAL as the fourth explicit choice (see the common GOAL workflow); verify native goal, independent review and own usage separately. The three existing arrangements for one or multiple phases are: manual owner-started roles, visible-agent role tasks, and one
+Render the shared startup card from currently exposed mechanisms. If the mode is open, include GOAL. Respect a settled choice. For GOAL verify native goal, independent review and own usage separately. The three existing arrangements for one or multiple phases are: manual owner-started roles, visible-agent role tasks, and one
 owner-facing Coordinator using distinct native subagents throughout the authorized task. Mode,
 delegation, reporting, dialogue and phase topology remain separate. Visible selection covers its
 role-chat launches; subagent selection creates no user-owned role/phase chat. Explain remaining

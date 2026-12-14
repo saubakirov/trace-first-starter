@@ -6,13 +6,11 @@ trigger: always_on
 
 This project follows Trace-First Workflow. Root instructions are already active; do not
 reload them. For `/tfw-*`, invoke the matching repository-local skill. The canonical workflow's Read Contract selects all further inputs.
-At new-task Plan entry, after identifying the request and active platform and completing the
-workflow's task-control and shared-rule reads, read exactly
-`.tfw/adapters/antigravity/coordinator.md` for the owner-facing startup card and initial mode choice.
-At Plan Step 5 validate that choice and current capability; re-read this selected profile only
-when the active surface or relevant capability materially changes. The task Coordinator uses the selected profile for new work. Do not preload other profiles or the tooling
-manifest, and do not load this profile for every role command. A missing or ambiguous selected
-pointer refuses a provider-specific offer and is reported without guessing.
+At new Plan entry, after task-control and shared-rule reads, inspect the active surface
+and read only `.tfw/adapters/antigravity/coordinator.md`. Address the substance first.
+Use the shared startup card at Step 5 or when a route decision matters sooner. Keep settled
+choices. Re-read only for material changes. A missing or ambiguous pointer prevents a
+tailored offer. Never preload other profiles or the tooling manifest for runtime roles.
 For new Full work select `manual`, `visible-agents`, `subagents`, or `goal` explicitly. Only GOAL uses
 `.tfw/workflows/goal.md`: one task, approved HL instead of TS, main-agent execution/fixes, bounded steps and fresh interim/final review. Only research/review use subagents; frozen historical attempt contracts keep their route.
 The other three modes admit one or several phases. One Coordinator may own phase-local cycles under authority;
@@ -20,7 +18,7 @@ distinct bounded phase Coordinators remain available. Apply `conventions.md` →
 for phase routes, independent context, continuation and actual capability limits. Historical GATEWAY/LEAD carriers remain readable,
 but a principal, title or host never supplies a route or mandate.
 
-At new-task entry, report `provision · addressed send · wait/readback · title/readback` from the
+For the Plan card, report `provision · addressed send · wait/readback · title/readback` from the
 mechanisms exposed in the current Antigravity surface, classifying each as `native`,
 `owner-assisted`, or `unavailable`. Opening one window or conversation does not provision distinct
 addressable TFW role units. Provision, addressed send, wait/readback, or title/readback is native
