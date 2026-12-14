@@ -86,6 +86,10 @@ If you are Codex, also read `.tfw/adapters/codex/README.md`. The init workflow u
 that contract to install `/tfw-*` commands in a new project or safely attach/repair
 them in an existing TFW project without resetting its state.
 
+For OpenCode, select `opencode` and check the [adapter instructions](adapters/opencode/README.md).
+In an existing TFW project use Adapter Attach/Repair. Check that shared project rules
+remain active when OpenCode starts reading `AGENTS.md`.
+
 For an existing project, continue with the ordinary route named by the current need:
 read `.tfw/workflows/update.md` before an upstream update, or `.tfw/workflows/release.md`
 before release preparation. Update attempts produce an immutable receipt; release work is

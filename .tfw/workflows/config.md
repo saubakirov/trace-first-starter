@@ -117,8 +117,11 @@ dependency, environment, oracle, evidence gap and stated limits, not by a change
 
 Expand the manifest's exact command records and select only installed adapters affected by this
 change. For `copy`, require source-byte equality. For `managed_block`, replace only the single
-declared marker range; report and preserve an unmarked file. Reject missing/extra commands, wrong
-roles, unresolved targets, duplicate blocks, drift, or a second-run diff. Preserve unrelated text.
+declared marker range for that adapter. Codex and OpenCode may share `AGENTS.md`.
+Verify each selected range separately. Preserve all other ranges and report a missing
+pair without appending it. Reject malformed, duplicate or overlapping ranges, missing
+or extra commands, wrong roles, unresolved targets, drift or a second-run diff. For
+OpenCode check template expansion as described in `.tfw/adapters/opencode/README.md`.
 The manifest is copy/check metadata, never runtime authority.
 
 The optional Daily package is outside that exact standard manifest command set. If selected Daily entries exist,

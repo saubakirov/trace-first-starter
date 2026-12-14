@@ -6,7 +6,7 @@ Use the conversation where you encountered the problem. Your agent can inspect t
 
 In English, try “Use tfw-feedback to investigate the last accounting failure.” For a feature question, say what decision you need to make.
 
-After installing or updating to a revision that includes Feedback, Codex, Antigravity and Claude Code have a workspace skill named `tfw-feedback` for their selected adapter. You can also say “Read `.tfw/extensions/feedback/SKILL.md` and apply it to this incident.” This file route also works in Cursor. An older installation without the file needs an update to a revision containing it. [Read the skill](.tfw/extensions/feedback/SKILL.md)
+After installing or updating to a revision that includes Feedback, Codex, Antigravity, OpenCode and Claude Code have a workspace skill named `tfw-feedback` for their selected adapter. You can also say “Read `.tfw/extensions/feedback/SKILL.md` and apply it to this incident.” This file route also works in Cursor. An older installation without the file needs an update to a revision containing it. [Read the skill](.tfw/extensions/feedback/SKILL.md)
 
 ## What comes back
 

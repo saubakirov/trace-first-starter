@@ -1,6 +1,8 @@
 <!-- TFW:CODEX:START -->
 ## Trace-First Workflow Commands
 
+This block applies only in Codex. Other tools use their own TFW entry points.
+
 `.tfw/` traces are truth/memory. For `/tfw-*`, invoke its skill or read the canonical workflow completely. Root instructions are active; the workflow's read contract selects all further inputs and owns Role Lock, gates, templates, evidence, stop and route. The command must work without a wrapper.
 
 **Working material and comments.** Keep raw output, logs, exports, screenshots and scratch
