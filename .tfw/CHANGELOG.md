@@ -5,23 +5,33 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [Semantic V
 
 ## [Unreleased]
 
-### 3.12.0 candidate
-
-- Answer the planning question before discussing who runs the work. Keep an explicit
-  choice before the first dependent action, retain settled choices and preserve the
-  owner's controls. Show the outcome, value and strongest real alternative in a form
-  the owner can judge. No invented stakeholder quote is required.
-- Add [optional project duty](extensions/main-agent/README.md) for evidence-based
-  replies, bounded events, transfer and weekly review. Installation starts nothing.
-- Align Plan and selected adapter copies, including the Antigravity four-mode entry.
-  See [migration and rollback](migrations/3.12.0.md).
-
 ### Documentation
 
 - FLC (`TFW_20261011-192605_FLC`): independently reviewed, bounded diagnosis of
   workflow completion, coordination and knowledge continuity. Preserves observed
   violations, contract ambiguities and evidence limits; changes no framework code,
   role rule or official operating mode. Owner accepted the diagnostic result for closure.
+
+## [3.12.0] — 2026-12-14
+
+### Changed
+
+- Plan answers the owner's question first. Choose a coordination mode when it
+  affects a decision or at Step 5, before any action that depends on it. Keep
+  settled choices and the owner's existing controls.
+- Show the outcome, how it creates value and the strongest real alternative in
+  a form the owner can judge. If only one route is viable, explain the constraint.
+  Use quotations only when there is a source.
+- Align the Coordinator profiles and adapter instructions. The Quick Start GOAL
+  example uses the current step and independent review limits.
+
+### Added
+
+- [Optional project duty](extensions/main-agent/README.md) covers answers backed by
+  evidence, bounded event handling, transfer and weekly review. Installing or
+  updating TFW starts no agent or timer.
+
+Update from 3.11.0 or any earlier supported version using the [3.12.0 migration and rollback guide](migrations/3.12.0.md).
 
 ## [3.11.0] — 2026-11-19
 

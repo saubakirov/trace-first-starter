@@ -65,7 +65,7 @@ After reading, you should understand:
   once. Full has no shared task cache or freshness duty; resolve the selected whole ID and
   read its task-local trace directly.
 
-For a prepared Full task the owner can say: **“Use GOAL: execute this agreed HL, up to three external attempts, independently review the whole candidate, then show me cost and diff.”** See [the four-mode choice and GOAL lifecycle](workflows/goal.md). No TS is created for this choice.
+For a prepared Full task the owner can say **“Use GOAL to carry out this agreed HL within the approved step limit. Get independent reviews at the agreed interval and when the result is ready. Show me the changes and cost for acceptance.”** See [the four-mode choice and GOAL lifecycle](workflows/goal.md). No TS is created for this choice.
 
 ## Step 3: Recommend to the human
 
