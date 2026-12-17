@@ -5,6 +5,16 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [Semantic V
 
 ## [Unreleased]
 
+### Added
+
+- Daily capture helper (`daily/2026/20261114-132119_daily-task-scripts`): optional, standard-library
+  `scripts/daily_close.py` for Claude Code finds the worker's own journal by session ID, collects
+  with the right revision and predecessor, receives, and prints or writes the token line in one
+  command; a failed capture becomes a failure receipt, an unknown owner or an unfound source a
+  binding gap. It counts tokens only; money stays with the helper's report and the task's captured
+  price basis. A line is reported as counted only when the helper's reconciliation counts it. The
+  Daily rules, the economics contract and the Codex route are unchanged.
+
 ### Documentation
 
 - FLC (`TFW_20261011-192605_FLC`): independently reviewed, bounded diagnosis of

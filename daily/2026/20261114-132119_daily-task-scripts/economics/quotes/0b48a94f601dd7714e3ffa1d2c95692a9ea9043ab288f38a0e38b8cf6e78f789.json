@@ -1,0 +1,39 @@
+{
+  "kind": "task_price_basis",
+  "observations": [
+    {
+      "checked_at": "2026-12-06T09:04:09+05:00",
+      "conditions": {
+        "inference_geo": "global",
+        "tier": "standard"
+      },
+      "currency": "USD",
+      "effective_from": null,
+      "model": "claude-opus-5-5",
+      "notes": [
+        "Claude Opus 5.5 row of the Model pricing table; cache hits priced at 0.05x base input (footnote 2).",
+        "Page read with WebFetch (converted text); curl bytes hashed as evidence."
+      ],
+      "provider": "anthropic",
+      "published_on": null,
+      "quote_id": "ee4fac99c1e624398c3f08de51b8144b9fe3f42d0bd6ee44fec41bfdc62905b1",
+      "rates": {
+        "cache_write_1h": "8",
+        "cache_write_5m": "5",
+        "cached": "0.20",
+        "fresh": "4",
+        "output": "20"
+      },
+      "schema_version": 1,
+      "source_evidence": {
+        "https://platform.claude.com/docs/en/about-claude/pricing": "d4d9ada85375fb28097928e15643e8beb078ec813b72df8ab76c31c237a8b199"
+      },
+      "source_urls": [
+        "https://platform.claude.com/docs/en/about-claude/pricing"
+      ],
+      "unit": "per_1M_text_tokens"
+    }
+  ],
+  "schema_version": 1,
+  "valuation_kind": "current_revaluation"
+}
