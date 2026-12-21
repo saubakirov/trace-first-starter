@@ -1527,6 +1527,25 @@ Uppercase remains reserved for project-root documents — `README.md`, `KNOWLEDG
 - Never request secrets in plain text. Use environment variables.
 - Evidence requires real-environment observation — deploying, opening, running, or viewing completed work in conditions beyond the build/test toolchain. VERIFIED status requires the observed deciding values in the EV row.
 
+### Publishing shared work
+
+Before a shared commit, identify the intended audience. Use a project-approved
+public identity and an appropriate contact address. Keep personal mail, private
+project or client names, private links and raw evidence in their approved
+location. Use neutral examples and relative paths. Treat a local path as a
+warning unless it exposes a protected value. Keep the private matching list
+outside published files and logs.
+
+Before any public transfer, check the exact outgoing content and history,
+including intermediate commits, merges, author and committer fields, taggers,
+messages, filenames, attachments and generated outputs. Use the project's
+publication checks. A private match, unknown destination, incomplete check
+or unreadable attachment holds the affected transfer for resolution. A clean
+tip or a check after upload cannot establish that the transfer was safe.
+Report the category and location without copying the value. Keep originals
+and historical evidence private when a public summary suffices. Passing a
+check grants no publication authority.
+
 ### Working material
 
 Working material is what a role makes for its own work and is neither result nor selected trace:

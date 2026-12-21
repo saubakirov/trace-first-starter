@@ -90,15 +90,38 @@ checks at the named §6 steps:
 
 ## 8. Git-Blob Publication Boundary
 
-New Git blobs must not exceed 5242880 bytes. `tools/git_blob_size_policy.json` contains
-exact pre-policy evidence exceptions with rationale and future owner-cleanup disposition,
-plus the two excluded attachment identities. No path pattern, renamed copy or changed
-object inherits an exception. The guard checks staged bytes and complete release ancestry;
-deleting an oversized file at the tip does not remove its historical object. Forbidden
-paths and objects must be absent from every reachable commit, including before the base tag.
+New Git blobs must not exceed 5242880 bytes. The guard checks staged bytes
+and complete release ancestry since the base. Deleting an oversized file at
+the tip does not remove its historical object. The local publisher uses a
+stricter limit for new material.
 
 The default release base is the highest reachable stable version on a proper ancestor.
 An explicit `--base v3.3.0` must resolve to an ancestor tag; a tag on Candidate cannot bypass
 the range. Shallow or incomplete history and unresolved inputs refuse the check. Read the
 JSON result and resolve its cause before continuing. CI uses full-history checkout.
 This repository policy adds no receiver runtime or receiving-project default.
+
+## 9. Public repository privacy
+
+Review the exact proposed remote, ref updates and outgoing objects before
+upload. Use only the approved publication base and explicit ref selections.
+Never publish a working branch, all local branches or all tags by default.
+A new branch, a merge and a tag each require their own coverage. Recheck the
+prepared site and source archive, including inherited content.
+
+- Commit with the contributor's approved public identity. Inspect both author
+  and committer addresses, tagger, messages, trailers and paths. Keep private
+  names and mail patterns in a local policy outside Git. A missing required
+  policy or an unverified range blocks public transfer.
+- Use local checks on staged files and all proposed outgoing history. Keep
+  routine local paths advisory. Block unapproved mail or project identifiers,
+  unreviewed archives and reintroduction of retired history. Log only a rule
+  identifier and safe location. A specific public example may be approved for
+  a named path and content version. Never waive a whole task directory.
+- Preserve original task evidence in the authorized private source. Publish
+  only selected, independently checked public records. Before changing an
+  existing public reference, verify migration, contributor work and tag
+  provenance. History changes, publication and recovery have separate authority.
+
+See [maintainer setup and history migration](tools/PUBLICATION.md) for the
+local publication guard, contributor transition and provenance lookup.

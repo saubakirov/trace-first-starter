@@ -8,6 +8,9 @@ Python, Git-history, pytest, or MkDocs requirements.
 - `migrations/2.0.0/` is the pinned pre-2.0 board-conversion bundle.
 - `check_git_blob_sizes.py` is the CI/release guard for oversized Git objects.
 
+See [publication and history migration](PUBLICATION.md) for maintainer
+checks and the local lookup for pins that predate 3.13.0.
+
 ## Retained verification
 
 The permanent pytest surface is deliberately limited to:

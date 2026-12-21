@@ -1,0 +1,33 @@
+name: Publish TFW 3.13.0
+on:
+  push:
+    tags: ['v3.13.0']
+
+permissions: {}
+
+jobs:
+  release:
+    if: github.repository == 'saubakirov/trace-first-starter' && github.event.created && !github.event.deleted
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Publish the verified release tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          repo="repos/$GITHUB_REPOSITORY"
+          tag_commit=$(gh api "$repo/commits/v3.13.0" --jq .sha)
+          test "$tag_commit" = "$GITHUB_SHA"
+          test "$tag_commit" = "$(gh api "$repo/commits/master" --jq .sha)"
+          gh release create v3.13.0 --repo "$GITHUB_REPOSITORY" --verify-tag --title 'TFW 3.13.0' --notes-file - <<'NOTES'
+          New Full GOAL tasks record the outcome, exit evidence and dependencies for each milestone in HL. GOAL uses that evidence to choose the next eligible action while preserving reviews, corrections and decisions reserved for the owner.
+
+          Shared publication rules now cover private identifiers, attribution, attachments and the full outgoing history. The upstream publisher adds local Git checks. No hooks or Git settings are installed in receiving projects.
+
+          **History change.** Earlier versions were republished for privacy. Commit IDs, tag objects and archive checksums changed. Original signatures do not attest to the rewritten objects. Historical raw attachments were withdrawn. Keep original receipts.
+
+          * Copied TFW files need no immediate action. Use the [3.13.0 migration guide](https://github.com/saubakirov/trace-first-starter/blob/v3.13.0/.tfw/migrations/3.13.0.md) when updating.
+          * For clones, forks or pinned dependencies, use the [transition instructions and local ID lookup](https://github.com/saubakirov/trace-first-starter/blob/v3.13.0/tools/PUBLICATION.md). Keep old work private and move reviewed changes onto a fresh clone. Do not merge the old history.
+          NOTES

@@ -12,6 +12,25 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [Semantic V
   violations, contract ambiguities and evidence limits; changes no framework code,
   role rule or official operating mode. Owner accepted the diagnostic result for closure.
 
+## [3.13.0] — 2026-12-21
+
+### Changed
+
+- REACH (`TFW_20261216-234515_REACH`): New Full GOAL tasks agree on milestone outcomes,
+  exit evidence and dependencies in HL §4. GOAL uses that evidence to choose the next
+  eligible action while preserving required reviews, fixes, limits and owner decisions.
+- Public delivery now checks identities, private names, attachments and the
+  outgoing history. Receiver projects choose their own publication controls.
+
+**History change.** Earlier public commits and tags were republished to remove
+private data. Original checksums and signatures do not certify the replacements.
+Keep existing project history and receipts. Use a fresh upstream checkout for
+new work and verify any pins before changing them.
+
+Update from a verified 3.12.1 installation, 3.12.0 or any earlier supported
+tag using the [3.13.0 migration and rollback guide](migrations/3.13.0.md).
+Existing approvals and historical GOAL contracts remain in force.
+
 ## [3.12.1] — 2026-12-14
 
 ### Added

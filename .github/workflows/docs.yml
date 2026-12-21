@@ -29,6 +29,9 @@ jobs:
       - name: Check Git blob sizes since the latest release tag
         run: python tools/check_git_blob_sizes.py release --candidate HEAD
 
+      - name: Check public history since the privacy migration
+        run: python tools/publication.py public-check 3c07424784cb297eaafc2e1c7a7eedc5f99fab03 "$(git rev-parse HEAD)"
+
       - name: Install dependencies
         run: pip install -r docs/requirements.txt
 

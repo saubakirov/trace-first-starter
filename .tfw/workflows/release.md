@@ -91,6 +91,11 @@ Use the project's own build/package/render checks. No common route requires Pyth
 `.tfw/VERSION`, `.tfw/CHANGELOG.md`, or a tag unless the project contract says so. Preserve the original
 worktree and producer commits; if integration changes operational contents, verify the changed result.
 
+Before a public transfer apply `.tfw/conventions.md` → `Publishing shared work`.
+Check the prepared output as the recipient will get it, including packaged
+history and generated documentation. Recheck the selected source and destination
+if either changes. Use the project's own private reporting route for findings.
+
 ## Step 4 — Trace and safety boundary
 
 Before a task-bound Full release-effect return, validate this Coordinator's

@@ -87,7 +87,18 @@ Render As-Is → To-Be; preserve the alternatives and choice rationale in §10 `
 ## 4. Phases 🔒 FROZEN
 Derive Phases (A, B, C...) with priorities 🔴🟡🟢 from the chosen outcome.
 Phases do not settle an unresolved strategic choice.
-Each Phase = separate TS→RF cycle.
+For a new Full GOAL, use this section as an outcome checklist within one task.
+Use one row for a single outcome. For each milestone state who can do what, the
+observable evidence sufficient to leave it, and what that evidence unlocks.
+Name prerequisites and any independent work that can proceed while a gate is
+closed. Reuse an existing roadmap that covers these points. Agree the criteria
+before execution. Keep progress and proof in the existing execution records.
+
+| Outcome and recipient | Exit evidence | Next outcome and prerequisites |
+|---|---|---|
+| {capability} | {observable check and required acceptance} | {successor, dependencies or final review} |
+
+For modes using TS, each Phase has its own TS→RF cycle.
 
 ### 4.1 Coordination Selection 🔒 FROZEN
 
@@ -100,7 +111,7 @@ Each Phase = separate TS→RF cycle.
 | manual / visible-agents / subagents / goal | owner-direct / delegated | {human owner handle} | {actual native address or pending until receipt} | {same actual Coordinator or distinct bounded phase holder, as authorized} | {bounded task/phases and roles} | {task/same-holder phase: human owner; distinct phase: actual task Coordinator} | tfw-gates-only / exact bounded iterative grant | native-gates / explicit owner-transfer | {owner-reserved decisions and controls} | {exact bounded grant or `none`} | {full commit/object ref} |
 
 > One-phase work has one task Coordinator. In long work, that unit owns strategy, dependencies,
-> ready phases, owner decisions and successor selection. All modes admit multiple phases. Selected
+> ready phases, owner decisions and successor selection. In GOAL, milestones stay within one task. In the other modes, selected
 > authority permits the same unit owning separate phase-local cycles or distinct bounded phase
 > holders. Same-holder completion is local; distinct holders return to the task Coordinator.
 > Record phase/round context policy: fresh independent Reviewer per new phase by default; same E/R

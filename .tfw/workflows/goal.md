@@ -29,6 +29,9 @@ Read tfw.goal from project_config.yaml. Show proposed bounds; owner-approved tas
 Preserve project choices and frozen contracts on update. The ordinary HL carries scope/VALUE,
 criteria, reservations, its frozen Contract line and positive numeric **Execution step limit**
 and **Review maximum interval** headers.
+For a new Full GOAL agree the milestone exits and dependencies in HL §4.
+One task can have several outcomes. Reuse the approved map across handoffs.
+
 Commit approval before execution. Status carries goal_contract: continuous-v1, goal_step: 0 and,
 after approval, goal_ref: task-local-HL-path @ full-reachable-commit. Read that frozen object.
 coordination_authority remains the separate launch mandate. Missing, mixed, draft or ambiguous
@@ -55,6 +58,18 @@ Before step N check authority, remaining budget, pending findings/review and cad
 start and oracle in ONB/EV before acting. Then persist its result and goal_step=N together before
 another step. Use the [existing event grammar](../economics/README.md#goal-attribution), without
 a new registry or a file per step. The status is current authority; traces prove its transitions.
+
+At the next-action decision, compare the current evidence with the approved
+exit in HL §4. When it holds, take the first verifiable action on the next
+eligible outcome, or request final review when ready. Defer optional refinements.
+When it does not hold, address the missing condition. If a gate blocks that work,
+use an independent authorized path, or report the exact decision or evidence needed.
+Keep required repairs, review deadlines, limits and owner decisions binding.
+Never infer acceptance from a local pass or invent a missing exit.
+
+In the existing result and next-act entry, identify the outcome, the evidence
+or remaining gap, and the next action it justifies. Reopen a met exit only on
+new material evidence or an approved change. No extra checkpoint is required.
 
 At compact/interruption save HL epoch, completed/pending step, latest review and next due,
 Candidate/base, open findings, next act and last measured source boundary. A start without result
